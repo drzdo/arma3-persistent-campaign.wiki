@@ -4,7 +4,7 @@ When player respawns, likely the first thing will be interaction with closest `z
 
 And then player has to set frequency on a TFAR radio. It is cool to do first three times, but soon it becomes a chore.
 
-A solution is: when arsenal is closed, the taken TFAR radio is reset to the frequency marked on the map. The map marker should start with `Freq SW ` and then goes the frequency:
+The solution is: when arsenal is closed, the taken TFAR radio is reset to the frequency marked on the map. The map marker should start with `Freq SW ` and then goes the frequency:
 
 ```
 Freq SW 53.4
