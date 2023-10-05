@@ -7,7 +7,7 @@ the scripts set some variables and wait for 5 seconds for them to synchronize.
 
 Maybe, waiting is redundant but I didn't dig deeper.
 
-After ~5 seconds, the game is saved to your local computer (to `profileNamespace`).
+Anyway, after ~5 seconds, the game is saved to your local computer (to `profileNamespace`).
 
 You can check it out by typing 
 
