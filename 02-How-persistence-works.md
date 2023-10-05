@@ -35,10 +35,11 @@ private _savedData = [
 - players' position, loadout, ACE medical
 - where last 100 kills were happening so the blood sprites can be placed there
 - all manually placed "static" objects like ACE trenches, ACE fortify buildings, Zeus placed things, static MG, custom buildings, etc.
+- all crates/containers with inventory in them
 - all active mines
 - all map markers
 - if fence/wall/tree/etc was destroyed by the tank/explosion/whatever - it will be saved as well
-- all vehicles (position, fuel, damage)
+- all vehicles (position, fuel, damage, inventory)
 - all units (position, loadout, ACE medical, role in vehicles)
 
 When unit is in vehicle and gets loaded in 3den editor, the unit does not look placed correctly in the vehicle:
