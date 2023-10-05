@@ -1,4 +1,5 @@
 When `#admin` is looking at a crate, in ACE Self-Interaction menu there will be an option to make this crate an arsenal:
+
 <img src="https://github.com/drzdo/arma3-persistent-campaign/assets/146330747/f2e79f1a-8cb5-4dbe-9665-c2ae316b10ff" width=500>
 
 
