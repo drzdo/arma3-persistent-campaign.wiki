@@ -8,7 +8,12 @@ Everything placed is persistent.
 
 Example of a garrisoned house that is a good defence position:
 
-![image](https://github.com/drzdo/arma3-persistent-campaign/assets/146330747/a007ef18-9669-42af-bce9-2ae9854bf0b1)
+<img src="https://github.com/drzdo/arma3-persistent-campaign/assets/146330747/a007ef18-9669-42af-bce9-2ae9854bf0b1" width=400>
+
+All objects in the ACE Fortify list:
+
+<img src="https://github.com/drzdo/arma3-persistent-campaign/assets/146330747/5dc5215a-e282-482a-808e-93ce2662bfa3" width=600>
+
 
 # Flag on vehicles
 
