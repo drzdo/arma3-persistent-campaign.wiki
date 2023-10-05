@@ -39,6 +39,8 @@ private _savedData = [
 - all active mines
 - all map markers
 - if fence/wall/tree/etc was destroyed by the tank/explosion/whatever - it will be saved as well
+- destroyed buildings
+- ACE rallypoint
 - all vehicles (position, fuel, damage, inventory)
 - all units (position, loadout, ACE medical, role in vehicles)
 
