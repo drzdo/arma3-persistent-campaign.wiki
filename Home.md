@@ -2,7 +2,6 @@
 
 _The picture means that you can play in different Chernarus maps while keeping the game objects persistent across the maps._
 
-You can do _a lot_ with these scripts. Check out the table of contents on the right side.
+You can do _a lot_ with these scripts.
 
-
-![flag](https://github.com/drzdo/arma3-persistent-campaign/assets/146330747/c73a59db-1de4-48a0-9637-cea8d3a75bb3)
+Check out the table of contents on the right side.
