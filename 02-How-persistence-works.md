@@ -1,3 +1,5 @@
+# Basics 
+
 When in-game player requests saving the game 
 
 - by typing in chat `/save`
@@ -43,6 +45,40 @@ private _savedData = [
 - ACE rallypoint
 - all vehicles (position, fuel, damage, inventory)
 - all units (position, loadout, ACE medical, role in vehicles)
+
+# Inventory
+
+Inventory of any player, vehicle and crate/box is persistent.
+
+A player can have a backpack with a rifle with plenty of attachments. When the player puts the backpack to the crate - nothing changes, the backpack with all its items is in there.
+
+But when the inventory is being saved, all nesting is removed. Basically, instead of having a tree
+
+```
+Backpack
+    Rifle
+        Scope
+        Silencer
+```
+
+this is what is being saved:
+
+```
+backpack
+rifle
+scope
+silencer
+```
+
+This is the easiest way to make things persistent.
+Saving and restoring the nested items is possible but tedious to implement.
+
+Basically, if the player puts a backpack with a rifle with a scope in the container - after saving and loading the inventory will have four separate items.
+
+Now, if a player wants to get his loadout back - they would need to repack everything manually: put scope on a rifle, put rifle to the backpack.
+This is tedious, therefore there is a way to make this container "an arsenal" (check out "Custom ACE Arsenal" wiki page).
+
+# Units in vehicles
 
 When unit is in vehicle and gets loaded in 3den editor, the unit does not look placed correctly in the vehicle:
 
